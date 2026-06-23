@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+
+# Only track design system files
+!README.md
+!tokens.json
+!.gitignore
